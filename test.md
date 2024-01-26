@@ -1,3 +1,6 @@
+The following code example shows a workflow that posts a welcome comment on a pull request when it is opened.
+
+```yaml annotate
 # The name of the workflow as it will appear in the "Actions" tab of the GitHub repository.
 name: Post welcome comment
 # The `on` keyword lets you define the events that trigger when the workflow is run.
@@ -21,3 +24,4 @@ jobs:
         env:
           GH_TOKEN: $
           PR_URL: $
+```
